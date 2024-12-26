@@ -189,7 +189,7 @@ path:modules/request-for-quotation/includes/Helper.php
 ```
 
 
-# In Dokna Wpml : 
+# In Dokan Wpml : 
 Path : dokan-wpml.php
 
 1. Register String:
