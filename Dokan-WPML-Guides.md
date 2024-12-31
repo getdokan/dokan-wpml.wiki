@@ -2,7 +2,7 @@
 - [JS String translation issue](https://github.com/getdokan/dokan-wpml/wiki/Dokan-WPML-Guides#wpml-javascript-translation-issue) 
 - [Dynamic text translation not working for large content](https://github.com/getdokan/dokan-wpml/wiki/Dokan-WPML-Guides#wpml-issue-dynamic-text-translation-not-working)
 - [Custom String Translation Guide](https://github.com/getdokan/dokan-wpml/wiki/Dokan-WPML-Guides#dokan-wpml---customdynamic-string-translation-guide)
-- [Translate product categories for vendor product add/edit page by WPML](https://github.com/getdokan/dokan-wpml/wiki/_new#wpml-issue-product-category-translation-issue-for-different-languages)
+- [Translate product categories for vendor product add/edit page by WPML](https://github.com/getdokan/dokan-wpml/wiki/Dokan-WPML-Guides#wpml-issue-product-category-translation-issue-for-different-languages)
 
 
 ***
