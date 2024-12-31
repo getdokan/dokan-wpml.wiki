@@ -1,4 +1,4 @@
-- [Text Detected in WPML String List but Not Translating after saving from Menu Manager](https://github.com/getdokan/dokan-wpml/wiki/_new#wpml-issue-text-detected-in-wpml-string-list-but-not-translating-after-saving-from-menu-manager)
+- [Text Detected in WPML String List but Not Translating after saving from Menu Manager](https://github.com/getdokan/dokan-wpml/wiki/Dokan-WPML-Guides#wpml-issue-text-detected-in-wpml-string-list-but-not-translating-after-saving-from-menu-manager)
 - [JS String translation issue](https://github.com/getdokan/dokan-wpml/wiki/_new#wpml-javascript-translation-issue) 
 - [Dynamic text translation not working for large content](https://github.com/getdokan/dokan-wpml/wiki/_new#wpml-issue-dynamic-text-translation-not-working)
 - [Custom String Translation Guide](https://github.com/getdokan/dokan-wpml/wiki/_new#dokan-wpml---customdynamic-string-translation-guide)
