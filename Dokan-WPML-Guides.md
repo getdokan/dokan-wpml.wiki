@@ -14,10 +14,13 @@
 
 ### Solution 
 1. Go to WPML → String Translation.
-2. Click on the "Translate texts in admin screens" link at the bottom of the page.
-3. Search for the text you want to translate on the next page.
-4. Select the text and click "Add to String Translation".
-5. Go back to String Translation and proceed to translate the selected text.
+2. Click on the **"Translate texts in admin screens"** link at the bottom of the page.
+<br />**(Applicable for versions below v4.7)**
+3. Expand **"Not seeing strings that you are looking for?"** & click on the **"Admin Texts Translation"** located at the bottom of the expanded details.
+<br />**(Applicable for version v4.7 and above)**
+4. Search for the text you want to translate on the next page.
+5. Select the text and click "Add to String Translation".
+6. Go back to String Translation and proceed to translate the selected text.
 
 I hope this helps resolve your issue! 👍🏻
 
