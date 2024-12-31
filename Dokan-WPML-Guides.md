@@ -274,11 +274,20 @@ https://github.com/getdokan/client-issue/issues/220
 
 ### Solution 
 1. (WPML Multilingual CMS, WooCommerce Multilingual & Multicurrency, Dokan - WPML Integration) plugins is required.
+
+**(Applicable for versions below v4.7)**
+
 2. Go to WPML → Settings → Taxonomies Translation → Product categories (product_cat) <<<-------- (set as translatable)
 3. Go to WooCoomerce → WooCommerce Multilingual & Multicurrency → Categories → Translate all categories → Hierarchy Synchronization → Translate with base language    <<<------------    (translate categories with base lang not translated lang)
 4. Flash the object/transient cache using `Redis object cache` plugin for maintain category hierarchy perfectly.
 5. Go to WoooCommerce Products → Categories <<<------------ (check the order of categories by visiting the translated category page)
 6. Set it up according to hierarchy, and re-check it in your vendor product edit/add page.
+
+**(Applicable for version v4.7 and above)**
+
+2. Go to **WooCoomerce → WooCommerce Multilingual & Multicurrency → Multilingual**
+3. Click on **Translate Taxonomy → Select Product Categories (as taxonomy)**
+4. Translate all the Categories in your selected language. (see the output)
 
 I hope this helps resolve your issue! 👍🏻
 
