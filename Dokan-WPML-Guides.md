@@ -287,7 +287,8 @@ https://github.com/getdokan/client-issue/issues/220
 
 2. Go to **WooCoomerce → WooCommerce Multilingual & Multicurrency → Multilingual**
 3. Click on **Translate Taxonomy → Select Product Categories (as taxonomy)**
-4. Translate all the Categories in your selected language. (see the output)
+4. Translate all the Categories in your selected language.
+5. Click on **Hierarchy Synchronization → Update Taxonomy Hierarchy** (see the output)
 
 I hope this helps resolve your issue! 👍🏻
 
