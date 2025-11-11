@@ -70,6 +70,7 @@ Unlike WPML, Loco Translate does support the creation of JSON files for JavaScri
 - `wp_set_script_translations('your-script-handle', 'your-text-domain', plugin_dir_path(__FILE__) . 'languages')`; 
 - Use Loco Translate's interface to provide translations for your strings.
 - Loco Translate will generate both .mo and .json files in your language directory.
+- After translating strings from Loco, we need to import that translated `.po` file from WPML .po importers.
 
 **Video Reference:** [**Link**](https://www.awesomescreenshot.com/video/33516481?key=65a6dfdfae5988e8769cf3a66f586a21)
 
